@@ -1,6 +1,6 @@
 ---
 title: "The Riemann Hypothesis, Claude, and Checkable Proofs"
-date: 2026-11-20
+date: 2026-11-20 00:00:00 -0700
 description: "Levent Alpöge’s AI-assisted Riemann proof, the Lean community’s verification, and the difference between checking and understanding."
 categories: [machine-learning]
 tags: [ai, mathematics, claude, formal-verification]

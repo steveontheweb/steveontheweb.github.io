@@ -1,6 +1,6 @@
 ---
 title: "From Inside AI: Palisade’s Interviews with the People Building It"
-date: 2026-09-29
+date: 2026-09-29 00:00:00 -0600
 description: "Current and former AI lab employees discuss risk, research culture, and the choices ahead in Palisade Research’s interview series."
 categories: [ai-safety]
 tags: [ai, interviews, palisade-research, governance]

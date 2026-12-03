@@ -1,6 +1,6 @@
 ---
 title: "Navier–Stokes and the Scale of AI-Assisted Discovery"
-date: 2026-09-08
+date: 2026-09-08 00:00:00 -0600
 description: "OpenAI’s reported Navier–Stokes result brings coordinated AI research and formal proof checking into focus."
 categories: [machine-learning]
 tags: [ai, mathematics, agents, formal-verification]

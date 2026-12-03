@@ -1,6 +1,6 @@
 ---
 title: "We Must Pace the Frontier, Part 2"
-date: 2026-11-30
+date: 2026-11-30 00:00:00 -0700
 description: "Dario Amodei describes Anthropic’s training delay, a waiting-period experiment, and proposals for governing frontier AI."
 categories: [ai-safety]
 tags: [ai, anthropic, governance, evaluation, recursive-self-improvement]

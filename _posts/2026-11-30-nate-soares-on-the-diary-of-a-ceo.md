@@ -1,6 +1,6 @@
 ---
 title: "Nate Soares on The Diary of a CEO"
-date: 2026-11-30
+date: 2026-11-30 00:00:00 -0700
 description: "A long-form interview connecting AI mathematics, recursive self-improvement, and the case for stopping the race."
 categories: [ai-safety]
 tags: [ai, interviews, nate-soares, recursive-self-improvement]

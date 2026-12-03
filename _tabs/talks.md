@@ -6,6 +6,8 @@ order: 3
 
 ## We Are Not Ready: AI Safety
 
-An animated slide deck (about 27 minutes). Use the arrow keys or swipe to move through it, and press **F** for fullscreen.
+Slides from a live presentation on AI safety. They were designed to accompany a speaker, so some context comes from the spoken talk.
+
+Use the arrow keys or swipe to move through the slides, and press **F** for fullscreen.
 
 [Open the slides](/talks/we-are-not-ready/){: .btn .btn-primary }

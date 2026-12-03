@@ -925,6 +925,24 @@ a:hover {
   text-transform: uppercase;
 }
 
+.about-talks {
+  max-width: 38rem;
+  margin: 0 0 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--studio-line);
+}
+
+.about-talks h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.25rem;
+}
+
+.about-talks p {
+  margin: 0.5rem 0 0;
+  color: var(--studio-muted);
+  font-size: 1rem;
+}
+
 .about-portrait {
   position: sticky;
   top: 2rem;

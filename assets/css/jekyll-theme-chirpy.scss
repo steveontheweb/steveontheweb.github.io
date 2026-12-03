@@ -1517,15 +1517,17 @@ a:hover {
 .studio-intro__signal {
   position: absolute;
   z-index: 0;
-  top: clamp(1.5rem, 3.5vw, 3.5rem);
-  bottom: clamp(1.5rem, 3.5vw, 3.5rem);
+  top: 50%;
+  bottom: auto;
   left: clamp(-3rem, -3vw, -1.5rem);
-  width: min(76%, 62rem);
+  width: min(80%, 62rem);
+  aspect-ratio: 1.87;
+  transform: translateY(-50%);
   overflow: hidden;
-  opacity: 0.78;
+  opacity: 0.8;
   pointer-events: none;
-  -webkit-mask-image: radial-gradient(ellipse at 52% 48%, #000 35%, transparent 78%);
-  mask-image: radial-gradient(ellipse at 52% 48%, #000 35%, transparent 78%);
+  -webkit-mask-image: radial-gradient(ellipse closest-side at 50% 48%, #000 28%, transparent 100%);
+  mask-image: radial-gradient(ellipse closest-side at 50% 48%, #000 28%, transparent 100%);
 }
 
 .studio-intro__signal canvas {
@@ -1781,6 +1783,8 @@ a:hover {
   }
 
   .studio-intro__signal {
+    aspect-ratio: auto;
+    transform: none;
     top: 1rem;
     bottom: auto;
     left: -3rem;

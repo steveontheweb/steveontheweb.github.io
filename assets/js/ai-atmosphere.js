@@ -97,7 +97,12 @@ export function createAtmosphere(THREE, mode = 'heat', pointer) {
           color += ember * speck * faultGlow * 0.4;
         }
         color *= texture;
-        gl_FragColor = vec4(color, envelope * 0.95);
+        // The plane can end inside a wide viewport. Fade its actual edges too,
+        // rather than relying on the outer canvas mask to hide the rectangle.
+        vec2 edgeDistance = min(sampleUV, 1.0 - sampleUV);
+        float edgeFade = smoothstep(0.0, 0.12, edgeDistance.x)
+                       * smoothstep(0.0, 0.14, edgeDistance.y);
+        gl_FragColor = vec4(color, envelope * edgeFade * 0.95);
         #include <tonemapping_fragment>
         #include <colorspace_fragment>
       }

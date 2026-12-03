@@ -1,5 +1,5 @@
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.185.1/build/three.module.min.js';
-import { createAtmosphere } from './ai-atmosphere.js?v=1';
+import { createAtmosphere } from './ai-atmosphere.js?v=2';
 
 const mount = document.querySelector('[data-home-signal]');
 if (mount) {
@@ -7,9 +7,9 @@ if (mount) {
   const scene = new THREE.Scene();
   const camera = new THREE.PerspectiveCamera(34, 1, .1, 20);
   camera.position.set(0, .12, 4.9);
-  const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: false });
+  const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
   renderer.setClearColor(0, 0);
-  renderer.setPixelRatio(Math.min(devicePixelRatio, 1.25));
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 1.5));
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.domElement.setAttribute('aria-hidden', 'true');
   mount.appendChild(renderer.domElement);

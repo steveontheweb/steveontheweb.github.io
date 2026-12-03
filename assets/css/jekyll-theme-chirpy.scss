@@ -112,6 +112,13 @@ a:hover {
   text-align: left;
 }
 
+.wordmark__credential {
+  font-size: 0.72em;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  white-space: nowrap;
+}
+
 #topbar-title {
   position: static;
   display: block !important;
@@ -1190,6 +1197,9 @@ a:hover {
 }
 
 @media (max-width: 389.98px) {
+  #topbar-title {
+    font-size: 1.3rem;
+  }
 
   .site-header__inner {
     grid-template-columns: minmax(0, 1fr) auto auto;

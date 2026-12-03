@@ -532,7 +532,8 @@ a:hover {
   gap: 0.45rem;
 }
 
-.footer-social {
+.footer-social,
+.about-social {
   display: grid;
   width: 2.5rem;
   height: 2.5rem;
@@ -550,14 +551,16 @@ a:hover {
     transform var(--studio-transition);
 }
 
-.footer-social:hover {
+.footer-social:hover,
+.about-social:hover {
   color: var(--studio-paper);
   border-color: rgba(131, 185, 244, 0.3);
   filter: drop-shadow(0 0 0.4rem rgba(87, 153, 229, 0.3));
   transform: translateY(-1px);
 }
 
-.footer-social:focus-visible {
+.footer-social:focus-visible,
+.about-social:focus-visible {
   border-color: var(--studio-blue-soft);
 }
 

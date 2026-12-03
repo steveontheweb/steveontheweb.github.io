@@ -1,18 +1,7 @@
 <header class="site-header" aria-label="Primary navigation">
   <div class="site-header__inner">
-    <a class="wordmark" href="{{ '/' | relative_url }}" aria-label="Steve on the Web, by Steve Middleton, P.Eng., home">
-      <img
-        class="wordmark__mark"
-        src="{{ '/assets/img/brand/steve-on-the-web-mark.png' | relative_url }}"
-        width="48"
-        height="48"
-        alt=""
-        aria-hidden="true"
-      >
-      <span class="wordmark__text">
-        <span class="wordmark__name" id="topbar-title">Steve on the Web</span>
-        <span class="wordmark__byline">Steve Middleton, P.Eng.</span>
-      </span>
+    <a class="wordmark" href="{{ '/' | relative_url }}" aria-label="{{ site.title }}, home">
+      <span class="wordmark__name" id="topbar-title">{{ site.title }}</span>
     </a>
 
     <nav class="site-nav site-nav--desktop" aria-label="Main menu">

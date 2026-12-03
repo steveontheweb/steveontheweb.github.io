@@ -5,8 +5,8 @@ description: "Dario Amodei describes Anthropic’s training delay, a waiting-per
 categories: [ai-safety]
 tags: [ai, anthropic, governance, evaluation, recursive-self-improvement]
 card_image:
-  path: /assets/img/blog/news-pacing-frontier.svg
-  alt: "A pause symbol interrupting accelerating research trajectories"
+  path: /assets/img/blog/news-pacing-frontier-trajectories.svg
+  alt: "Research trajectories approaching a safety threshold"
   source: Original editorial illustration
 featured: false
 content_type: article

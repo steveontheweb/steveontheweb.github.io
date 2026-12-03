@@ -18,7 +18,7 @@ timezone:
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: Steve on the Web # the publication name used in browser titles and metadata
+title: Steve Middleton # the publication name used in browser titles and metadata
 
 tagline: Technical art, machine learning, and AI safety. # it will display as the sub-title
 
@@ -102,7 +102,7 @@ cdn:
 avatar: assets/img/headshot5-720.jpg
 
 # the logo above the avatar
-logo: assets/img/steveontheweb.png
+logo: # Identity uses the full name without a separate brand mark.
 
 # boolean type, the global switch for TOC in posts.
 toc: true
